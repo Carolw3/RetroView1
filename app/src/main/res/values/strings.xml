@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">RetroView</string>
+
+    <string name="icono_login">Icono login</string>
+    <string name="writeYourName">Escribe tu nombre aqui</string>
+    <string name="name">name</string>
+    <string name="writeYourPassword">Escribe la contraseña</string>
+    <string name="password">password</string>
+    <string name="recoverPassword">Recuperar Contraseña</string>
+    <string name="CreateAccount">Crear Cuenta</string>
+    <string name="login">LOGIN</string>
+    <string name="guest">INVITADO</string>
+    <string name="TitleLogin">Titulo_Login</string>
+    <string name="iconUser">IconoUser</string>
+    <string name="filters">FILTROS</string>
+    <string name="mostRecent">Mas recientes</string>
+    <string name="description">Descripcion del post y información o textos complementarios...</string>
+    <string name="idUserString">1001</string>
+    <string name="dataCreatedString">10/02/2026</string>
+    <string name="Title">Titulo</string>
+    <string name="descripction_user">Descripcion User</string>
+</resources>

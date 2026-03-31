@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RetroView" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.RetroView" parent="Base.Theme.RetroView" />
+
+    <style name="fondoApp">
+        <item name= "android:background">@color/bg_turquesa</item>
+    </style>
+    <style name="vectorAssets">
+        <item name="android:tint">@color/azul_real</item>
+    </style>
+    <style name="fondoCards">
+        <item name="android:background">@color/bg_gris_claro</item>
+    </style>
+
+    <style name="fondoCardsSmall">
+        <item name="android:background">@color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+tools:context=".PostPatchActivity"
+android:padding="25dp">
+
+<TextView
+    android:id="@+id/tvTituloArticulo"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    android:layout_marginTop="12dp"
+    android:text="Escribe el titulo de tu articulo"
+    android:textColor="@color/black">
+
+</TextView>
+
+<EditText
+    android:id="@+id/etTitleCreate"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="50dp"
+    android:hint="Titulo"
+    app:layout_constraintTop_toBottomOf="@+id/tvTituloArticulo"
+    app:layout_constraintStart_toStartOf="parent"
+    android:layout_marginBottom="12dp">
+
+</EditText>
+
+<TextView
+    android:id="@+id/tvAutor"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:layout_constraintTop_toBottomOf="@+id/etTitleCreate"
+    app:layout_constraintStart_toStartOf="parent"
+    android:layout_marginTop="80dp"
+    android:text="Escribe tu nombre de usuario si tienes"
+    android:textColor="@color/black">
+
+</TextView>
+
+<EditText
+    android:id="@+id/etIdUser"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="50dp"
+    android:hint="Escribe aqui tu ID de usuario"
+    app:layout_constraintTop_toBottomOf="@+id/tvAutor"
+    app:layout_constraintStart_toStartOf="parent">
+
+</EditText>
+
+
+<TextView
+    android:id="@+id/tvEscribeDescripcion"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="80dp"
+    android:text="Escribe una descripcion paara tu articulo"
+    android:textColor="@color/black"
+    app:layout_constraintTop_toBottomOf="@+id/etIdUser"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintBottom_toTopOf="@+id/cvAñadirDescrippcion">
+
+</TextView>
+
+<androidx.cardview.widget.CardView
+    android:id="@+id/cvAñadirDescrippcion"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintTop_toBottomOf="@+id/tvEscribeDescripcion"
+    android:layout_marginVertical="50dp"
+    app:cardCornerRadius="16dp"
+    android:theme="@style/fondoCardsSmall">
+
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp"
+        android:gravity="top|start"
+        android:hint="Esribe aqui la descripción"
+        android:inputType="textMultiLine"
+        android:scrollbars="vertical">
+
+    </EditText>
+</androidx.cardview.widget.CardView>
+
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/clBotonCrear"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    >
+
+    <Button
+        android:id="@+id/btCreatePost"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CREAR"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btEditPost"
+        app:layout_constraintStart_toStartOf="parent">
+    </Button>
+
+    <Button
+        android:id="@+id/btEditPost"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EDITAR"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btCreatePost">
+    </Button>
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
